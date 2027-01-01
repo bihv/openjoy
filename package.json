@@ -1,0 +1,51 @@
+{
+  "name": "joydict",
+  "version": "1.1.0",
+  "private": true,
+  "description": "JoyDict — Minimalist Chrome extension for instant dictionary lookup, translation, bilingual YouTube subtitles, BYOK AI insights, and spaced-repetition flashcards.",
+  "license": "MIT",
+  "author": "Bi Ho",
+  "homepage": "https://joydict.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bihv/joydict.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bihv/joydict/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "dictionary",
+    "translator",
+    "youtube-subtitles",
+    "spaced-repetition",
+    "flashcards",
+    "language-learning",
+    "ai",
+    "byok"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs --watch",
+    "build": "node scripts/generate-icons.mjs && tsc --noEmit && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "icons": "node scripts/generate-icons.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.295",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  }
+}

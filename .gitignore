@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Packaged extension archives & signing keys
+*.zip
+*.crx
+*.pem
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# OS & editor files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Local AI agent & code-graph tooling
+.agents/
+graphify-out/
+.graphifyignore
